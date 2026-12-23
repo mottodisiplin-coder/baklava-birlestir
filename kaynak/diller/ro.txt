@@ -1,0 +1,105 @@
+Baklava Merge
+Leagă dulciurile înainte să plece clienții!
+Scor
+Record
+Lingură
+Scutură
+Joacă
+Continuă
+Încearcă iar
+Record nou!
+Vezi reclama și continuă
+1 inimă, tavă curată și clienți calmi
+Pauză
+Sunet
+Muzică
+Vibrații
+Da
+Nu
+Limbă
+Cartea deserturilor
+Setări
+Înapoi
+Meniu principal
+Confidențialitatea reclamelor
+Politica de confidențialitate
+Comanda zilei: {n} × {x}
+Premiu: 1 lingură, 1 scuturare
+Comandă gata! +1 lingură, +1 scuturare
+Gata, mâine vine alta
+Atinge dulcele pe care vrei să-l scoți
+Nicio reclamă acum, încearcă mai târziu
+Versiune de test: aici va apărea o reclamă
+Trage peste 3 dulciuri la fel și ridică degetul!
+Lanțuri mai lungi, deserturi mai mari: 3, 5, 8!
+{x}: s-a terminat
+Vezi o reclamă scurtă și primești 1
+Vezi reclama
+Nu, mulțumesc
+combo
+Nivel
+clienți
+Niveluri
+Infinit
+Modul infinit se deschide la nivelul 8
+stele
+Start
+Clienții au plecat!
+Provocare nouă!
+Ultimul client e Pașa! Va cere ceva mare.
+Vine Pașa!
+FEBRA SIROPULUI!
+Ce rapid!
+Haps!
+Cadou de 3 stele:
+Nu pierde niciun client pentru 3 stele
+Ai servit {a} din {b} clienți
+Fistic|Alună|Bomboană akide|Rahat|Lokma|Şekerpare|Biscuit cu migdale|Halka|Künefe|Güllaç|Baklava
+Ai reușit!|Foarte bine!|Perfect!
+Frumos!|Super!|Uimitor!|Legendar!
+Cofetăria din colț|Marele Bazar|Feribotul Bosfor|Cappadocia|Parc de distracții|Bucătăria palatului
+Biscuit ars|Pană de curent|Dulce înghețat|Mare agitată|Albină obraznică
+Nu se leagă. Fă două lanțuri lângă el, sau unul de 5, ca să-l spargi.|E lumină doar în jurul degetului. Ține minte tava!|Înghețat nu se leagă. Un lanț alături topește gheața.|Tava se înclină și dulciurile alunecă.|Strică un dulce când se umple inelul. Atinge-o înainte!
+Magazin
+Aur
+Fără reclame
+Fără reclame între niveluri. Cele cu premiu rămân opționale.
+Al tău
+Folosește
+În uz
+Urmă de miere|Urmă curcubeu|Urmă de gheață|Urmă de foc
+Nu ai destul aur
+Cumpărăturile merg doar în versiunea din Play Store
+Mulțumim!
+Realizări
+Ia
+Servește {n} clienți|Fă {n} lanțuri de 8|Adună {n} stele|Treci {n} niveluri|Pornește {n} febre ale siropului|Alungă {n} albine|Sparge {n} biscuiți arși|Câștigă {n} dueluri|Fă {n} baclavale|Joacă {n} zile la rând
+Cadoul zilei
+Ziua {n}
+Duel
+Ligă
+Aceeași tavă, aceiași clienți, 90 de secunde. Câștigă scorul mai mare!
+Găsește adversar
+Joacă cu un prieten
+Creează cod
+Cod
+Intră
+Spune-i prietenului acest cod:
+Caut adversar…
+Exersează cu un robot
+Niciun adversar acum. Exersează cu un robot sau încearcă iar.
+Fără conexiune la internet
+Jocul online nu este încă deschis
+Tu
+Ai câștigat!
+Ai pierdut
+Egalitate!
+Au rămas {n} zile
+Fii primul săptămâna asta!
+Schimbă-mi numele
+Șterge datele mele online
+Datele tale online au fost șterse
+Săptămâna trecută ai fost nr. {n}!
+Cod negăsit
+Renunță
+Continuă pentru {n} aur

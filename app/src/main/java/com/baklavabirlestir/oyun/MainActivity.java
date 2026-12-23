@@ -36,6 +36,7 @@ public class MainActivity extends Activity {
     private boolean reklamBasladi, odulYukleniyor, gecisYukleniyor;
     private RewardedAd odullu;
     private InterstitialAd gecis;
+    private Dukkan dukkan;
     private long odulZamani, gecisZamani;
 
     @Override protected void onCreate(Bundle b) {
@@ -59,6 +60,7 @@ public class MainActivity extends Activity {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) { return true; }
             @Override public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) { recreate(); return true; }
         });
+        dukkan = new Dukkan(this, kod -> runOnUiThread(() -> { if (!isDestroyed()) web.evaluateJavascript(kod, null); }));
         web.addJavascriptInterface(new Kopru(), "Native");
         FrameLayout kok = new FrameLayout(this);
         kok.setBackgroundColor(getColor(R.color.zemin));
@@ -148,6 +150,9 @@ public class MainActivity extends Activity {
                 r.show(MainActivity.this);
             });
         }
+        @JavascriptInterface public void shopSync() { dukkan.esitle(); }
+        @JavascriptInterface public void buy(String id) { dukkan.satinAl(id); }
+        @JavascriptInterface public void buyDone(String jeton, boolean tuket) { dukkan.teslimEdildi(jeton, tuket); }
         @JavascriptInterface public boolean privacyNeeded() { return tercihGerekli; }
         @JavascriptInterface public void privacy() {
             runOnUiThread(() -> UserMessagingPlatform.showPrivacyOptionsForm(MainActivity.this, hata -> izinSonucu()));
@@ -164,6 +169,6 @@ public class MainActivity extends Activity {
     private void geri() { web.evaluateJavascript("window.nativeBack?nativeBack():false", s -> { if (!"true".equals(s)) moveTaskToBack(true); }); }
     @Override public void onBackPressed() { geri(); }
     @Override protected void onPause() { web.evaluateJavascript("window.nativePause&&nativePause()", null); web.onPause(); super.onPause(); }
-    @Override protected void onResume() { super.onResume(); web.onResume(); web.evaluateJavascript("window.nativeResume&&nativeResume()", null); odulYukle(); gecisYukle(); }
-    @Override protected void onDestroy() { web.destroy(); super.onDestroy(); }
+    @Override protected void onResume() { super.onResume(); web.onResume(); web.evaluateJavascript("window.nativeResume&&nativeResume()", null); odulYukle(); gecisYukle(); dukkan.esitle(); }
+    @Override protected void onDestroy() { dukkan.kapat(); web.destroy(); super.onDestroy(); }
 }

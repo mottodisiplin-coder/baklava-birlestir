@@ -1,0 +1,105 @@
+Baklava Merge
+Łącz słodycze, zanim klienci odejdą!
+Punkty
+Rekord
+Łyżka
+Potrząśnij
+Graj
+Dalej
+Spróbuj znów
+Nowy rekord!
+Obejrzyj reklamę i graj dalej
+1 serce, czysta taca i spokojni klienci
+Pauza
+Dźwięk
+Muzyka
+Wibracje
+Wł.
+Wył.
+Język
+Księga deserów
+Opcje
+Wróć
+Menu główne
+Prywatność reklam
+Polityka prywatności
+Zamówienie dnia: {n} × {x}
+Nagroda: 1 łyżka, 1 potrząśnięcie
+Zamówienie gotowe! +1 łyżka, +1 potrząśnięcie
+Gotowe, jutro będzie nowe
+Dotknij słodycza do usunięcia
+Brak reklamy, spróbuj później
+Wersja próbna: tu pojawi się reklama
+Przesuń palcem po 3 takich samych i puść!
+Dłuższy łańcuch to większy deser: 3, 5, 8!
+{x}: brak
+Obejrzyj krótką reklamę i zdobądź 1
+Obejrzyj reklamę
+Nie, dziękuję
+combo
+Poziom
+klienci
+Poziomy
+Bez końca
+Tryb bez końca od poziomu 8
+gwiazdki
+Start
+Klienci odeszli!
+Nowe wyzwanie!
+Ostatni klient to Pasza! Zamówi coś dużego.
+Nadchodzi Pasza!
+SZAŁ SYROPU!
+Ale szybko!
+Chaps!
+Prezent za 3 gwiazdki:
+Nie strać klienta, by zdobyć 3 gwiazdki
+Obsłużeni klienci: {a} z {b}
+Pistacja|Orzech laskowy|Cukierek akide|Lokum|Lokma|Şekerpare|Ciastko migdałowe|Halka|Künefe|Güllaç|Baklava
+Udało się!|Bardzo dobrze!|Idealnie!
+Ładnie!|Świetnie!|Niesamowicie!|Legenda!
+Osiedlowa cukiernia|Wielki Bazar|Prom na Bosforze|Kapadocja|Wesołe miasteczko|Kuchnia pałacowa
+Spalone ciastko|Brak prądu|Zamrożony słodycz|Wzburzone morze|Psotna pszczoła
+Nie łączy się. Zrób obok dwa łańcuchy lub jeden z 5, by je rozbić.|Światło jest tylko wokół palca. Zapamiętaj tacę!|Zamrożony się nie łączy. Łańcuch obok roztopi lód.|Taca się przechyla, a słodycze zsuwają.|Psuje słodycz, gdy pierścień się wypełni. Dotknij jej wcześniej!
+Sklep
+Złoto
+Bez reklam
+Usuwa reklamy między poziomami. Reklamy z nagrodą są dobrowolne.
+Twoje
+Użyj
+W użyciu
+Miodowy ślad|Tęczowy ślad|Lodowy ślad|Ognisty ślad
+Za mało złota
+Zakupy działają tylko w wersji ze Sklepu Play
+Dziękujemy!
+Osiągnięcia
+Odbierz
+Obsłuż klientów: {n}|Zrób łańcuchy z 8: {n}|Zbierz gwiazdki: {n}|Przejdź poziomy: {n}|Uruchom Szał syropu: {n}|Przegoń pszczoły: {n}|Rozbij spalone ciastka: {n}|Wygraj pojedynki: {n}|Zrób baklawy: {n}|Graj dni z rzędu: {n}
+Prezent dnia
+Dzień {n}
+Pojedynek
+Liga
+Ta sama taca, ci sami klienci, 90 sekund. Wygrywa lepszy wynik!
+Znajdź rywala
+Graj ze znajomym
+Utwórz kod
+Kod
+Dołącz
+Podaj znajomemu ten kod:
+Szukam rywala…
+Trening z robotem
+Teraz brak rywali. Poćwicz z robotem lub spróbuj ponownie.
+Brak połączenia z internetem
+Gra online nie jest jeszcze otwarta
+Ty
+Wygrana!
+Przegrana
+Remis!
+Pozostało dni: {n}
+Bądź pierwszy w tym tygodniu!
+Zmień moją nazwę
+Usuń moje dane online
+Twoje dane online usunięto
+W zeszłym tygodniu: miejsce {n}!
+Nie znaleziono kodu
+Poddaj się
+Graj dalej za {n} złota

@@ -1,0 +1,105 @@
+Baklava Merge
+Link sweets, serve before they leave!
+Score
+Best
+Spoon
+Shake
+Play
+Continue
+Try again
+New best!
+Watch ad to continue
+Get 1 heart, a clean tray and calm customers
+Paused
+Sound
+Music
+Vibration
+On
+Off
+Language
+Dessert book
+Settings
+Back
+Main menu
+Ad privacy choices
+Privacy policy
+Today's order: {n} × {x}
+Reward: 1 spoon, 1 shake
+Order complete! +1 spoon, +1 shake
+Done, a new one comes tomorrow
+Tap the sweet you want to remove
+No ad available right now, try again soon
+Trial version: an ad will show here
+Slide across 3 matching sweets, then let go!
+Longer chains make bigger sweets: 3, 5, 8!
+{x}: none left
+Watch a short ad to earn 1
+Watch ad
+No thanks
+combo
+Level
+customers
+Levels
+Endless
+Endless mode opens at level 8
+stars
+Start
+Customers left!
+New challenge!
+The last customer is the Pasha! Expect a big order.
+The Pasha is coming!
+SYRUP RUSH!
+So fast!
+Chomp!
+3-star gift:
+Lose no customer to get 3 stars
+You served {a} of {b} customers
+Pistachio|Hazelnut|Akide candy|Turkish delight|Lokma|Şekerpare|Almond cookie|Halka|Künefe|Güllaç|Baklava
+You did it!|Very good!|Perfect!
+Nice!|Great!|Amazing!|Legendary!
+Corner Shop|Grand Bazaar|Bosphorus Ferry|Cappadocia|Funfair|Palace Kitchen
+Burnt cookie|Power cut|Frozen sweet|Rough sea|Cheeky bee
+It never links and takes up space. Make two chains next to it, or one chain of 5, to break it.|When the lights go out, only the area around your finger is lit. Remember the tray!|It cannot be linked while frozen. Make a chain next to it to melt the ice.|The tray tilts from side to side and the sweets slide.|It lands on a sweet and spoils it when the ring fills. Tap it first!
+Shop
+Gold
+No ads
+Removes ads between levels. Reward ads stay optional.
+Owned
+Use
+In use
+Honey trail|Rainbow trail|Ice trail|Fire trail
+Not enough gold
+Purchases only work in the Play Store version
+Thank you!
+Achievements
+Claim
+Serve {n} customers|Make {n} chains of 8|Collect {n} stars|Pass {n} levels|Start {n} Syrup Rushes|Chase away {n} bees|Break {n} burnt cookies|Win {n} duels|Make {n} baklavas|Play {n} days in a row
+Daily gift
+Day {n}
+Duel
+League
+Same tray, same customers, 90 seconds. Highest score wins!
+Find opponent
+Play a friend
+Create code
+Code
+Join
+Tell your friend this code:
+Looking for an opponent…
+Practice with a robot
+No opponent right now. Practice with a robot or try again.
+Could not reach the internet
+Online play is not open yet
+You
+You win!
+You lose
+Draw!
+{n} days left
+Be the first this week!
+Change my name
+Delete my online data
+Your online data was deleted
+You finished #{n} last week!
+Code not found
+Give up
+Continue for {n} gold

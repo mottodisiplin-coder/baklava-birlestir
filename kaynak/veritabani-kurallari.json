@@ -1,0 +1,69 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "bekle": {
+      ".read": "auth != null && query.limitToLast <= 20",
+      ".indexOn": ["t"],
+      "$u": {
+        ".write": "auth != null && auth.uid === $u",
+        ".validate": "newData.hasChildren(['o', 't'])",
+        "o": { ".validate": "newData.isString() && newData.val().matches(/^[A-Z2-9]{5}$/)" },
+        "t": { ".validate": "newData.val() === now" },
+        "$x": { ".validate": false }
+      }
+    },
+    "oda": {
+      "$o": {
+        ".read": "auth != null",
+        ".write": "auth != null && ((!data.exists() && newData.child('a').val() === auth.uid && !newData.child('b').exists() && !newData.child('pa').exists() && !newData.child('pb').exists()) || (data.exists() && !newData.exists() && ((data.child('a').val() === auth.uid && !data.child('b').exists()) || ((data.child('a').val() === auth.uid || data.child('b/u').val() === auth.uid) && data.child('t').val() < now - 300000))))",
+        ".validate": "$o.matches(/^[A-Z2-9]{5}$/) && newData.hasChildren(['a', 'an', 's', 't'])",
+        "a": { ".validate": "newData.isString()" },
+        "an": { ".validate": "newData.isString() && newData.val().matches(/^[0-9][0-9]?-[0-9]{4}$/)" },
+        "s": { ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() < 2147483647" },
+        "t": { ".validate": "newData.val() === now || newData.val() === data.val()" },
+        "b": {
+          ".write": "auth != null && !data.exists() && newData.exists() && data.parent().child('a').exists() && data.parent().child('a').val() !== auth.uid && data.parent().child('t').val() > now - 600000",
+          ".validate": "newData.hasChildren(['u', 'n', 't'])",
+          "u": { ".validate": "newData.val() === auth.uid" },
+          "n": { ".validate": "newData.isString() && newData.val().matches(/^[0-9][0-9]?-[0-9]{4}$/)" },
+          "t": { ".validate": "newData.val() === now" },
+          "$x": { ".validate": false }
+        },
+        "pa": {
+          ".write": "auth != null && newData.exists() && data.parent().child('a').val() === auth.uid && data.parent().child('b').exists() && data.child('f').val() !== true && now < data.parent().child('b/t').val() + 150000",
+          ".validate": "newData.hasChildren(['s', 'f', 't'])",
+          "s": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 2000000" },
+          "f": { ".validate": "newData.isBoolean()" },
+          "t": { ".validate": "newData.val() === now" },
+          "$x": { ".validate": false }
+        },
+        "pb": {
+          ".write": "auth != null && newData.exists() && data.parent().child('b/u').val() === auth.uid && data.child('f').val() !== true && now < data.parent().child('b/t').val() + 150000",
+          ".validate": "newData.hasChildren(['s', 'f', 't'])",
+          "s": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 2000000" },
+          "f": { ".validate": "newData.isBoolean()" },
+          "t": { ".validate": "newData.val() === now" },
+          "$x": { ".validate": false }
+        },
+        "$x": { ".validate": false }
+      }
+    },
+    "lig": {
+      "$w": {
+        ".read": "auth != null && query.limitToLast <= 50",
+        ".indexOn": ["p"],
+        "$u": {
+          ".read": "auth != null && auth.uid === $u",
+          ".write": "auth != null && auth.uid === $u",
+          ".validate": "newData.hasChildren(['n', 'p', 'w', 't'])",
+          "n": { ".validate": "newData.isString() && newData.val().matches(/^[0-9][0-9]?-[0-9]{4}$/)" },
+          "p": { ".validate": "newData.isNumber() && newData.val() >= 0 && (newData.val() === data.val() || (newData.val() <= (data.exists() ? data.val() : 0) + 100 && newData.parent().child('t').val() === now && (!data.exists() || data.parent().child('t').val() < now - 10000)))" },
+          "w": { ".validate": "newData.isNumber() && ('' + newData.val()) === $w && now >= newData.val() * 604800000 - 259500000 && now < newData.val() * 604800000 + 345900000" },
+          "t": { ".validate": "newData.val() === now || newData.val() === data.val()" },
+          "$x": { ".validate": false }
+        }
+      }
+    }
+  }
+}

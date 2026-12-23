@@ -1,0 +1,105 @@
+Baklava Merge
+Collega i dolci e servi prima che vadano via!
+Punti
+Record
+Cucchiaio
+Scuoti
+Gioca
+Continua
+Riprova
+Nuovo record!
+Guarda e continua
+1 cuore, vassoio pulito e clienti calmi
+Pausa
+Suono
+Musica
+Vibrazione
+Sì
+No
+Lingua
+Libro dei dolci
+Opzioni
+Indietro
+Menu principale
+Privacy degli annunci
+Informativa sulla privacy
+Ordine di oggi: {n} × {x}
+Premio: 1 cucchiaio, 1 scossa
+Ordine pronto! +1 cucchiaio, +1 scossa
+Fatto, domani ne arriva un altro
+Tocca il dolce da togliere
+Nessun annuncio ora, riprova più tardi
+Versione di prova: qui apparirà un annuncio
+Scorri su 3 dolci uguali e lascia!
+Catene più lunghe, dolci più grandi: 3, 5, 8!
+{x}: finiti
+Guarda un breve annuncio e ottieni 1
+Guarda annuncio
+No, grazie
+combo
+Livello
+clienti
+Livelli
+Infinito
+La modalità infinita si apre al livello 8
+stelle
+Inizia
+I clienti sono andati via!
+Nuova sfida!
+L'ultimo cliente è il Pascià! Vorrà un dolce grande.
+Arriva il Pascià!
+FEBBRE DI SCIROPPO!
+Velocissimo!
+Gnam!
+Regalo 3 stelle:
+Non perdere clienti per avere 3 stelle
+Hai servito {a} clienti su {b}
+Pistacchio|Nocciola|Caramella akide|Lokum|Lokma|Şekerpare|Biscotto alle mandorle|Halka|Künefe|Güllaç|Baklava
+Ce l'hai fatta!|Molto bene!|Perfetto!
+Bello!|Ottimo!|Incredibile!|Leggendario!
+Negozio di quartiere|Gran Bazar|Traghetto del Bosforo|Cappadocia|Luna park|Cucina del palazzo
+Biscotto bruciato|Blackout|Dolce ghiacciato|Mare mosso|Ape dispettosa
+Non si collega. Fai due catene accanto, o una da 5, per romperlo.|C'è luce solo intorno al dito. Ricorda il vassoio!|Ghiacciato non si collega. Una catena accanto scioglie il ghiaccio.|Il vassoio si inclina e i dolci scivolano.|Rovina un dolce quando l'anello è pieno. Toccala prima!
+Negozio
+Oro
+Senza pubblicità
+Toglie gli annunci tra i livelli. Quelli a premio restano facoltativi.
+Tuo
+Usa
+In uso
+Scia di miele|Scia arcobaleno|Scia di ghiaccio|Scia di fuoco
+Oro insufficiente
+Gli acquisti funzionano solo nella versione Play Store
+Grazie!
+Obiettivi
+Ritira
+Servi {n} clienti|Fai {n} catene da 8|Raccogli {n} stelle|Supera {n} livelli|Avvia {n} febbri di sciroppo|Scaccia {n} api|Rompi {n} biscotti bruciati|Vinci {n} duelli|Fai {n} baklava|Gioca {n} giorni di fila
+Regalo del giorno
+Giorno {n}
+Duello
+Lega
+Stesso vassoio, stessi clienti, 90 secondi. Vince chi fa più punti!
+Trova avversario
+Gioca con un amico
+Crea codice
+Codice
+Entra
+Dai questo codice al tuo amico:
+Cerco un avversario…
+Allenati con un robot
+Nessun avversario ora. Allenati con un robot o riprova.
+Nessuna connessione a Internet
+Il gioco online non è ancora aperto
+Tu
+Hai vinto!
+Hai perso
+Pareggio!
+{n} giorni rimasti
+Sii il primo questa settimana!
+Cambia il mio nome
+Elimina i miei dati online
+I tuoi dati online sono stati eliminati
+La settimana scorsa sei arrivato n. {n}!
+Codice non trovato
+Arrenditi
+Continua per {n} oro

@@ -1,0 +1,105 @@
+Baklava Merge
+Relie les douceurs, sers avant qu'ils partent !
+Score
+Record
+Cuillère
+Secouer
+Jouer
+Continuer
+Réessayer
+Nouveau record !
+Voir une pub et continuer
+1 cœur, un plateau propre et des clients calmes
+Pause
+Son
+Musique
+Vibration
+Oui
+Non
+Langue
+Carnet de desserts
+Réglages
+Retour
+Menu principal
+Choix de confidentialité des pubs
+Politique de confidentialité
+Commande du jour : {n} × {x}
+Récompense : 1 cuillère, 1 secousse
+Commande prête ! +1 cuillère, +1 secousse
+Terminé, une nouvelle arrive demain
+Touche la douceur à enlever
+Pas de pub disponible, réessaie bientôt
+Version d'essai : une pub s'affichera ici
+Glisse sur 3 douceurs identiques puis relâche !
+Plus la chaîne est longue, plus le dessert est gros : 3, 5, 8 !
+{x} : épuisé
+Regarde une courte pub pour en gagner 1
+Voir une pub
+Non merci
+combo
+Niveau
+clients
+Niveaux
+Infini
+Le mode infini s'ouvre au niveau 8
+étoiles
+C'est parti
+Les clients sont partis !
+Nouveau défi !
+Le dernier client est le Pacha ! Il voudra un gros dessert.
+Le Pacha arrive !
+FOLIE SIROP !
+Trop rapide !
+Miam !
+Cadeau 3 étoiles :
+Ne perds aucun client pour avoir 3 étoiles
+{a} clients servis sur {b}
+Pistache|Noisette|Bonbon akide|Loukoum|Lokma|Şekerpare|Biscuit aux amandes|Halka|Künefe|Güllaç|Baklava
+Réussi !|Très bien !|Parfait !
+Joli !|Super !|Incroyable !|Légendaire !
+Pâtisserie du coin|Grand Bazar|Ferry du Bosphore|Cappadoce|Fête foraine|Cuisine du palais
+Biscuit brûlé|Panne de courant|Douceur gelée|Mer agitée|Abeille coquine
+Il ne se relie pas. Fais deux chaînes à côté, ou une chaîne de 5, pour le casser.|Seul le tour de ton doigt est éclairé. Mémorise le plateau !|Impossible à relier gelée. Une chaîne à côté fait fondre la glace.|Le plateau penche et les douceurs glissent.|Elle gâche une douceur quand l'anneau est plein. Touche-la avant !
+Boutique
+Or
+Sans pub
+Plus de pubs entre les niveaux. Les pubs à récompense restent au choix.
+Acquis
+Utiliser
+Utilisé
+Trace de miel|Trace arc-en-ciel|Trace de glace|Trace de feu
+Pas assez d'or
+Achats possibles seulement dans la version Play Store
+Merci !
+Succès
+Prendre
+Sers {n} clients|Fais {n} chaînes de 8|Gagne {n} étoiles|Passe {n} niveaux|Lance {n} Folies sirop|Chasse {n} abeilles|Casse {n} biscuits brûlés|Gagne {n} duels|Fais {n} baklavas|Joue {n} jours de suite
+Cadeau du jour
+Jour {n}
+Duel
+Ligue
+Même plateau, mêmes clients, 90 secondes. Le meilleur score gagne !
+Trouver un adversaire
+Jouer avec un ami
+Créer un code
+Code
+Rejoindre
+Donne ce code à ton ami :
+Recherche d'un adversaire…
+S'entraîner avec un robot
+Aucun adversaire pour l'instant. Entraîne-toi avec un robot ou réessaie.
+Pas de connexion Internet
+Le jeu en ligne n'est pas encore ouvert
+Toi
+Gagné !
+Perdu
+Égalité !
+{n} jours restants
+Sois le premier cette semaine !
+Changer mon nom
+Supprimer mes données en ligne
+Tes données en ligne ont été supprimées
+Tu as fini n° {n} la semaine dernière !
+Code introuvable
+Abandonner
+Continuer pour {n} or

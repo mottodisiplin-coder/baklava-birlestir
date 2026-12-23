@@ -1,0 +1,105 @@
+Baklava Merge
+Ligue os doces e sirva antes que saiam!
+Pontos
+Recorde
+Colher
+Agitar
+Jogar
+Continuar
+Tentar de novo
+Novo recorde!
+Ver anúncio e continuar
+1 coração, bandeja limpa e clientes calmos
+Pausa
+Som
+Música
+Vibração
+Sim
+Não
+Idioma
+Livro de doces
+Ajustes
+Voltar
+Menu principal
+Privacidade dos anúncios
+Política de privacidade
+Pedido de hoje: {n} × {x}
+Prêmio: 1 colher, 1 agitar
+Pedido pronto! +1 colher, +1 agitar
+Feito, amanhã chega outro
+Toque no doce que quer tirar
+Sem anúncio agora, tente mais tarde
+Versão de teste: um anúncio aparecerá aqui
+Deslize sobre 3 doces iguais e solte!
+Correntes maiores fazem doces maiores: 3, 5, 8!
+{x}: acabou
+Veja um anúncio curto e ganhe 1
+Ver anúncio
+Não, obrigado
+combo
+Nível
+clientes
+Níveis
+Infinito
+O modo infinito abre no nível 8
+estrelas
+Começar
+Os clientes foram embora!
+Novo desafio!
+O último cliente é o Paxá! Ele vai pedir algo grande.
+O Paxá está chegando!
+FEBRE DA CALDA!
+Que rápido!
+Nhac!
+Presente de 3 estrelas:
+Não perca clientes para ganhar 3 estrelas
+Você serviu {a} de {b} clientes
+Pistache|Avelã|Bala akide|Lokum|Lokma|Şekerpare|Biscoito de amêndoa|Halka|Künefe|Güllaç|Baklava
+Conseguiu!|Muito bem!|Perfeito!
+Boa!|Ótimo!|Incrível!|Lendário!
+Doceria da esquina|Grande Bazar|Balsa do Bósforo|Capadócia|Parque de diversões|Cozinha do palácio
+Biscoito queimado|Falta de luz|Doce congelado|Mar agitado|Abelha sapeca
+Não se liga. Faça duas correntes ao lado, ou uma de 5, para quebrar.|Só há luz em volta do seu dedo. Memorize a bandeja!|Congelado não se liga. Uma corrente ao lado derrete o gelo.|A bandeja inclina e os doces deslizam.|Ela estraga um doce quando o anel enche. Toque nela antes!
+Loja
+Ouro
+Sem anúncios
+Remove os anúncios entre níveis. Os de prêmio continuam opcionais.
+Seu
+Usar
+Em uso
+Rastro de mel|Rastro arco-íris|Rastro de gelo|Rastro de fogo
+Ouro insuficiente
+Compras só funcionam na versão da Play Store
+Obrigado!
+Conquistas
+Pegar
+Sirva {n} clientes|Faça {n} correntes de 8|Junte {n} estrelas|Passe {n} níveis|Ative {n} febres da calda|Espante {n} abelhas|Quebre {n} biscoitos queimados|Vença {n} duelos|Faça {n} baklavas|Jogue {n} dias seguidos
+Presente diário
+Dia {n}
+Duelo
+Liga
+Mesma bandeja, mesmos clientes, 90 segundos. Vence quem fizer mais pontos!
+Achar rival
+Jogar com amigo
+Criar código
+Código
+Entrar
+Diga este código ao seu amigo:
+Procurando rival…
+Treinar com robô
+Nenhum rival agora. Treine com um robô ou tente de novo.
+Sem conexão com a internet
+O jogo online ainda não abriu
+Você
+Você venceu!
+Você perdeu
+Empate!
+Faltam {n} dias
+Seja o primeiro da semana!
+Mudar meu nome
+Apagar meus dados online
+Seus dados online foram apagados
+Você ficou em {n}º na semana passada!
+Código não encontrado
+Desistir
+Continuar por {n} de ouro

@@ -1,0 +1,105 @@
+Baklava Merge
+Sambung manisan sebelum pelanggan pergi!
+Skor
+Rekor
+Sendok
+Guncang
+Main
+Lanjut
+Coba lagi
+Rekor baru!
+Tonton iklan, lanjut
+1 hati, nampan bersih, pelanggan tenang
+Jeda
+Suara
+Musik
+Getar
+Nyala
+Mati
+Bahasa
+Buku manisan
+Setelan
+Kembali
+Menu utama
+Pilihan privasi iklan
+Kebijakan privasi
+Pesanan hari ini: {n} × {x}
+Hadiah: 1 sendok, 1 guncang
+Pesanan selesai! +1 sendok, +1 guncang
+Selesai, besok ada yang baru
+Ketuk manisan yang ingin dibuang
+Iklan belum tersedia, coba lagi nanti
+Versi uji: iklan akan muncul di sini
+Geser jari di 3 manisan yang sama, lalu lepas!
+Rantai lebih panjang, manisan lebih besar: 3, 5, 8!
+{x}: habis
+Tonton iklan singkat untuk dapat 1
+Tonton iklan
+Tidak, terima kasih
+kombo
+Level
+pelanggan
+Level
+Tanpa akhir
+Mode tanpa akhir terbuka di level 8
+bintang
+Mulai
+Pelanggan pergi!
+Tantangan baru!
+Pelanggan terakhir adalah Pasha! Pesanannya besar.
+Pasha datang!
+WAKTU SIRUP!
+Cepat sekali!
+Nyam!
+Hadiah 3 bintang:
+Jangan kehilangan pelanggan untuk 3 bintang
+{a} dari {b} pelanggan terlayani
+Pistachio|Hazelnut|Permen akide|Lokum|Lokma|Şekerpare|Kue almond|Halka|Künefe|Güllaç|Baklava
+Berhasil!|Bagus sekali!|Sempurna!
+Bagus!|Hebat!|Luar biasa!|Legendaris!
+Toko Sudut|Grand Bazaar|Feri Bosporus|Kapadokia|Pasar Malam|Dapur Istana
+Kue gosong|Mati lampu|Manisan beku|Laut bergelombang|Lebah nakal
+Tidak bisa disambung. Buat dua rantai di dekatnya, atau satu rantai 5, untuk memecahkannya.|Hanya sekitar jarimu yang terang. Ingat isi nampan!|Saat beku tidak bisa disambung. Rantai di dekatnya mencairkan es.|Nampan miring dan manisan bergeser.|Merusak manisan saat lingkaran penuh. Ketuk dia dulu!
+Toko
+Emas
+Tanpa iklan
+Menghapus iklan antar level. Iklan hadiah tetap pilihanmu.
+Milikmu
+Pakai
+Dipakai
+Jejak madu|Jejak pelangi|Jejak es|Jejak api
+Emas tidak cukup
+Pembelian hanya bisa di versi Play Store
+Terima kasih!
+Pencapaian
+Ambil
+Layani {n} pelanggan|Buat {n} rantai 8|Kumpulkan {n} bintang|Lewati {n} level|Mulai {n} Waktu Sirup|Usir {n} lebah|Pecahkan {n} kue gosong|Menangkan {n} duel|Buat {n} baklava|Main {n} hari berturut-turut
+Hadiah harian
+Hari {n}
+Duel
+Liga
+Nampan sama, pelanggan sama, 90 detik. Skor tertinggi menang!
+Cari lawan
+Main dengan teman
+Buat kode
+Kode
+Gabung
+Beri tahu temanmu kode ini:
+Mencari lawan…
+Latihan dengan robot
+Belum ada lawan. Latihan dengan robot atau coba lagi.
+Tidak ada koneksi internet
+Main online belum dibuka
+Kamu
+Kamu menang!
+Kamu kalah
+Seri!
+{n} hari lagi
+Jadilah yang pertama minggu ini!
+Ganti namaku
+Hapus data online-ku
+Data online-mu sudah dihapus
+Minggu lalu kamu peringkat {n}!
+Kode tidak ditemukan
+Menyerah
+Lanjut dengan {n} emas

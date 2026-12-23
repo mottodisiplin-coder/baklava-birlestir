@@ -1,0 +1,105 @@
+Baklava Merge
+Verbind zoetigheid voor de klanten weggaan!
+Score
+Record
+Lepel
+Schudden
+Spelen
+Doorgaan
+Opnieuw
+Nieuw record!
+Bekijk advertentie, ga door
+1 hart, een schoon blad en rustige klanten
+Pauze
+Geluid
+Muziek
+Trillen
+Aan
+Uit
+Taal
+Dessertboek
+Opties
+Terug
+Hoofdmenu
+Advertentieprivacy
+Privacybeleid
+Bestelling van vandaag: {n} × {x}
+Beloning: 1 lepel, 1 keer schudden
+Bestelling klaar! +1 lepel, +1 schudden
+Klaar, morgen komt er een nieuwe
+Tik op het snoepje dat weg moet
+Nu geen advertentie, probeer het later
+Testversie: hier komt een advertentie
+Veeg over 3 dezelfde en laat los!
+Langere kettingen maken grotere desserts: 3, 5, 8!
+{x}: op
+Bekijk een korte advertentie en krijg er 1
+Bekijk advertentie
+Nee, bedankt
+combo
+Level
+klanten
+Levels
+Eindeloos
+Eindeloos opent bij level 8
+sterren
+Start
+De klanten zijn weg!
+Nieuwe uitdaging!
+De laatste klant is de Pasja! Hij wil iets groots.
+De Pasja komt eraan!
+SIROOPTIJD!
+Zo snel!
+Hap!
+3-sterrencadeau:
+Verlies geen klant voor 3 sterren
+{a} van {b} klanten geholpen
+Pistache|Hazelnoot|Akide-snoep|Lokum|Lokma|Şekerpare|Amandelkoek|Halka|Künefe|Güllaç|Baklava
+Gelukt!|Heel goed!|Perfect!
+Mooi!|Super!|Geweldig!|Legendarisch!
+Buurtwinkel|Grote Bazaar|Bosporusveer|Cappadocië|Kermis|Paleiskeuken
+Verbrand koekje|Stroomstoring|Bevroren snoep|Ruwe zee|Brutale bij
+Verbindt nooit. Maak er twee kettingen naast, of één van 5, om het te breken.|Alleen rond je vinger is licht. Onthoud het blad!|Bevroren kan het niet verbinden. Een ketting ernaast smelt het ijs.|Het blad kantelt en alles schuift.|Ze bederft een snoepje als de ring vol is. Tik haar eerst aan!
+Winkel
+Goud
+Geen advertenties
+Geen advertenties tussen levels. Beloningsvideo's blijven optioneel.
+Van jou
+Gebruik
+In gebruik
+Honingspoor|Regenboogspoor|IJsspoor|Vuurspoor
+Niet genoeg goud
+Kopen werkt alleen in de Play Store-versie
+Bedankt!
+Prestaties
+Pak
+Help {n} klanten|Maak {n} kettingen van 8|Verzamel {n} sterren|Haal {n} levels|Start {n}× Sirooptijd|Verjaag {n} bijen|Breek {n} verbrande koekjes|Win {n} duels|Maak {n} baklava's|Speel {n} dagen achter elkaar
+Dagelijks cadeau
+Dag {n}
+Duel
+Competitie
+Zelfde blad, zelfde klanten, 90 seconden. De hoogste score wint!
+Zoek tegenstander
+Speel met een vriend
+Maak code
+Code
+Meedoen
+Geef je vriend deze code:
+Tegenstander zoeken…
+Oefen met een robot
+Nu geen tegenstander. Oefen met een robot of probeer opnieuw.
+Geen internetverbinding
+Online spelen is nog niet open
+Jij
+Gewonnen!
+Verloren
+Gelijkspel!
+Nog {n} dagen
+Wees de eerste deze week!
+Verander mijn naam
+Wis mijn onlinegegevens
+Je onlinegegevens zijn gewist
+Vorige week werd je nr. {n}!
+Code niet gevonden
+Opgeven
+Ga door voor {n} goud

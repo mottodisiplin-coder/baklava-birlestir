@@ -1,0 +1,105 @@
+Baklava Merge
+¡Une dulces y sirve antes de que se vayan!
+Puntos
+Récord
+Cuchara
+Agitar
+Jugar
+Continuar
+Reintentar
+¡Nuevo récord!
+Ver anuncio y continuar
+1 corazón, bandeja limpia y clientes tranquilos
+Pausa
+Sonido
+Música
+Vibración
+Sí
+No
+Idioma
+Libro de postres
+Ajustes
+Volver
+Menú principal
+Privacidad de anuncios
+Política de privacidad
+Pedido de hoy: {n} × {x}
+Premio: 1 cuchara, 1 agitar
+¡Pedido listo! +1 cuchara, +1 agitar
+Hecho, mañana llega otro
+Toca el dulce que quieres quitar
+No hay anuncios ahora, prueba más tarde
+Versión de prueba: aquí saldrá un anuncio
+¡Desliza sobre 3 dulces iguales y suelta!
+Cadenas más largas, postres más grandes: ¡3, 5, 8!
+{x}: no quedan
+Mira un anuncio corto y gana 1
+Ver anuncio
+No, gracias
+combo
+Nivel
+clientes
+Niveles
+Infinito
+El modo infinito se abre en el nivel 8
+estrellas
+Empezar
+¡Los clientes se fueron!
+¡Nuevo reto!
+¡El último cliente es el Pachá! Pedirá algo grande.
+¡Llega el Pachá!
+¡FIEBRE DE ALMÍBAR!
+¡Qué rápido!
+¡Ñam!
+Regalo de 3 estrellas:
+No pierdas clientes para ganar 3 estrellas
+Serviste a {a} de {b} clientes
+Pistacho|Avellana|Caramelo akide|Lokum|Lokma|Şekerpare|Galleta de almendra|Halka|Künefe|Güllaç|Baklava
+¡Lo lograste!|¡Muy bien!|¡Perfecto!
+¡Bien!|¡Genial!|¡Increíble!|¡Legendario!
+Tienda del barrio|Gran Bazar|Ferry del Bósforo|Capadocia|Feria|Cocina del palacio
+Galleta quemada|Apagón|Dulce congelado|Mar agitado|Abeja traviesa
+No se une. Haz dos cadenas al lado, o una de 5, para romperla.|Solo hay luz alrededor de tu dedo. ¡Recuerda la bandeja!|Congelado no se une. Una cadena al lado derrite el hielo.|La bandeja se inclina y los dulces resbalan.|Estropea un dulce cuando se llena el anillo. ¡Tócala antes!
+Tienda
+Oro
+Sin anuncios
+Quita los anuncios entre niveles. Los de premio siguen siendo opcionales.
+Tuyo
+Usar
+En uso
+Rastro de miel|Rastro arcoíris|Rastro de hielo|Rastro de fuego
+No tienes suficiente oro
+Las compras solo funcionan en la versión de Play Store
+¡Gracias!
+Logros
+Recoger
+Sirve a {n} clientes|Haz {n} cadenas de 8|Consigue {n} estrellas|Supera {n} niveles|Activa {n} fiebres de almíbar|Espanta {n} abejas|Rompe {n} galletas quemadas|Gana {n} duelos|Haz {n} baklavas|Juega {n} días seguidos
+Regalo diario
+Día {n}
+Duelo
+Liga
+Misma bandeja, mismos clientes, 90 segundos. ¡Gana quien haga más puntos!
+Buscar rival
+Jugar con un amigo
+Crear código
+Código
+Unirse
+Dile este código a tu amigo:
+Buscando rival…
+Practicar con un robot
+No hay rivales ahora. Practica con un robot o vuelve a intentarlo.
+Sin conexión a Internet
+El juego en línea aún no está abierto
+Tú
+¡Ganaste!
+Perdiste
+¡Empate!
+Quedan {n} días
+¡Sé el primero esta semana!
+Cambiar mi nombre
+Borrar mis datos en línea
+Tus datos en línea se borraron
+¡Quedaste n.º {n} la semana pasada!
+Código no encontrado
+Rendirse
+Continuar por {n} de oro

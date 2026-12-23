@@ -1,0 +1,105 @@
+Baklava Merge
+Şirniyyatları birləşdir, müştəri getmədən çatdır!
+Xal
+Rekord
+Qaşıq
+Silkələ
+Oyna
+Davam et
+Yenidən cəhd et
+Yeni rekord!
+Reklama bax, davam et
+1 can, təmiz sini və sakit müştərilər
+Fasilə
+Səs
+Musiqi
+Titrəmə
+Açıq
+Bağlı
+Dil
+Şirniyyat dəftəri
+Ayarlar
+Geri
+Ana menyu
+Reklam məxfiliyi seçimləri
+Məxfilik siyasəti
+Bugünkü sifariş: {n} × {x}
+Mükafat: 1 qaşıq, 1 silkələmə
+Sifariş hazırdır! +1 qaşıq, +1 silkələmə
+Tamamlandı, sabah yenisi gələcək
+Götürmək istədiyin şirniyyata toxun
+İndi reklam yoxdur, bir azdan yoxla
+Sınaq versiyası: reklam burada görünəcək
+3 eyni şirniyyatın üstündən barmağını sürüşdür, burax!
+Uzun zəncir daha böyük şirniyyat edir: 3, 5, 8!
+{x}: bitdi
+Qısa reklama bax, 1 ədəd qazan
+Reklama bax
+Yox, sağ ol
+kombo
+Səviyyə
+müştəri
+Səviyyələr
+Sonsuz
+Sonsuz rejim 8-ci səviyyədə açılır
+ulduz
+Başla
+Müştərilər getdi!
+Yeni çətinlik!
+Son müştəri Paşadır! Böyük şirniyyat istəyəcək.
+Paşa gəlir!
+ŞƏRBƏT VAXTI!
+Çox sürətli!
+Ham!
+3 ulduz hədiyyəsi:
+3 ulduz üçün heç bir müştərini itirmə
+{b} müştəridən {a} nəfərinə çatdın
+Püstə|Fındıq|Akide konfeti|Lokum|Lokma|Şəkərpare|Badam peçenyesi|Halka|Künefe|Güllaç|Paxlava
+Bacardın!|Çox yaxşı!|Qüsursuz!
+Gözəl!|Əla!|Möhtəşəm!|Əfsanə!
+Məhəllə şirniyyatçısı|Qapalı Çarşı|Boğaz gəmisi|Kapadokya|Lunapark|Saray mətbəxi
+Yanıq peçenye|İşıq kəsintisi|Donmuş şirniyyat|Dalğalı dəniz|Nadinc arı
+Birləşmir. Qırmaq üçün yanında iki zəncir və ya 5-lik bir zəncir qur.|Yalnız barmağının ətrafı işıqlıdır. Sinini yadda saxla!|Buzlu ikən birləşmir. Yanındakı zəncir buzu əridir.|Sini yana əyilir, şirniyyatlar sürüşür.|Halqa dolanda şirniyyatı korlayır. Əvvəl sən ona toxun!
+Mağaza
+Qızıl
+Reklamsız oyun
+Səviyyələr arasındakı reklamlar yığışır. Mükafatlı reklamlar istəyə bağlı qalır.
+Sənin
+Seç
+Seçilib
+Bal izi|Göy qurşağı izi|Buz izi|Od izi
+Qızılın çatmır
+Alış yalnız Play Store versiyasında işləyir
+Təşəkkürlər!
+Nailiyyətlər
+Götür
+{n} müştəriyə xidmət et|{n} dəfə 8-lik zəncir qur|{n} ulduz topla|{n} səviyyə keç|{n} dəfə Şərbət Vaxtı başlat|{n} arı qov|{n} yanıq peçenye qır|{n} duel qazan|{n} paxlava düzəlt|{n} gün ardıcıl oyna
+Gündəlik hədiyyə
+Gün {n}
+Duel
+Liqa
+Eyni sini, eyni müştərilər, 90 saniyə. Çox xal yığan qazanır!
+Rəqib tap
+Dostunla oyna
+Kod yarat
+Kod
+Qoşul
+Bu kodu dostuna de:
+Rəqib axtarılır…
+Robotla məşq et
+İndi rəqib yoxdur. Robotla məşq et və ya yenidən yoxla.
+İnternetə qoşulmaq olmadı
+Onlayn oyun hələ açılmayıb
+Sən
+Qazandın!
+Uduzdun
+Heç-heçə!
+{n} gün qaldı
+Bu həftə birinci ol!
+Adımı dəyiş
+Onlayn məlumatımı sil
+Onlayn məlumatın silindi
+Keçən həftə yerin: {n}!
+Kod tapılmadı
+Təslim ol
+{n} qızılla davam et

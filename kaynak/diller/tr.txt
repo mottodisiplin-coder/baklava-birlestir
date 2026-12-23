@@ -1,0 +1,105 @@
+Baklava Birleştir
+Zinciri kur, müşteri kaçmadan yetiştir!
+Puan
+Rekor
+Kaşık
+Salla
+Oyna
+Devam et
+Tekrar dene
+Yeni rekor!
+Reklam izle, devam et
+1 can kazan, yanıklar temizlensin, müşteriler sakinleşsin
+Mola
+Ses
+Müzik
+Titreşim
+Açık
+Kapalı
+Dil
+Tatlı defteri
+Ayarlar
+Geri
+Ana menü
+Reklam gizlilik tercihleri
+Gizlilik politikası
+Bugünün siparişi: {n} × {x}
+Ödül: 1 kaşık, 1 sallama
+Sipariş tamam! +1 kaşık, +1 sallama
+Tamamlandı, yarın yenisi gelir
+Kaldırmak istediğin tatlıya dokun
+Reklam şu an yüklenemedi, biraz sonra dene
+Deneme sürümü: reklam burada gösterilecek
+Aynı tatlıların üstünden parmağını kaydır, 3 tane bağla, bırak!
+Uzun zincir daha büyük tatlı yapar: 3, 5, 8!
+{x} hakkı bitti
+Kısa bir reklam izle, 1 hak kazan
+Reklam izle
+Vazgeç
+kat
+Bölüm
+müşteri
+Bölümler
+Sonsuz
+Sonsuz mod 8. bölümde açılır
+yıldız
+Başla
+Müşteriler kaçtı!
+Yeni zorluk!
+Son müşteri Paşa! Büyük bir tatlı isteyecek.
+Paşa geliyor!
+ŞERBET ZAMANI!
+Çok hızlı!
+Ham!
+3 yıldız hediyesi:
+Hiç müşteri kaçırmadan 3 yıldız al
+{b} müşteriden {a} tanesine yetiştin
+Fıstık|Fındık|Akide şekeri|Lokum|Lokma|Şekerpare|Acıbadem|Halka tatlısı|Künefe|Güllaç|Baklava
+Başardın!|Çok iyi!|Kusursuz!
+Güzel!|Harika!|Müthiş!|Efsane!
+Mahalle Tatlıcısı|Kapalıçarşı|Boğaz Vapuru|Kapadokya|Lunapark|Saray Mutfağı
+Yanık kurabiye|Elektrik kesintisi|Donmuş tatlı|Dalgalı deniz|Arsız arı
+Bağlanmaz, yer kaplar. Yanında iki zincir ya da tek 5'li zincir yap, kırılsın.|Işık gidince yalnızca parmağının çevresi aydınlık. Yerleri aklında tut!|Buzluyken bağlanmaz. Yanında zincir yapınca buzu çözülür.|Tepsi sağa sola yatar, tatlılar kayar.|Bir tatlıya konar, halka dolunca onu bozar. Önce sen ona dokun!
+Dükkân
+Altın
+Reklamsız oyun
+Aradaki reklamlar kalkar. Ödüllü reklamlar isteğe bağlı kalır.
+Senin
+Kullan
+Kullanılıyor
+Bal izi|Gökkuşağı izi|Buz izi|Ateş izi
+Yeterli altının yok
+Satın alma yalnızca Play Store sürümünde çalışır
+Teşekkürler!
+Başarılar
+Al
+{n} müşteriye yetiş|{n} kez 8'li zincir kur|{n} yıldız topla|{n} bölüm geç|{n} kez Şerbet Zamanı başlat|{n} arı kov|{n} yanık kurabiye kır|{n} düello kazan|{n} baklava yap|{n} gün üst üste oyna
+Günlük hediye
+{n}. gün
+Düello
+Lig
+Aynı tepsi, aynı müşteriler, 90 saniye. Çok puan alan kazanır!
+Rakip bul
+Arkadaşınla oyna
+Kod oluştur
+Kod
+Katıl
+Bu kodu arkadaşına söyle:
+Rakip aranıyor…
+Robotla çalış
+Şu an rakip yok. Robotla çalışabilir ya da yeniden deneyebilirsin.
+İnternete ulaşılamadı
+Çevrimiçi yarışma henüz açılmadı
+Sen
+Kazandın!
+Kaybettin
+Berabere!
+{n} gün kaldı
+Bu hafta ilk sen ol!
+Adımı değiştir
+Çevrimiçi verimi sil
+Çevrimiçi verin silindi
+Geçen hafta {n}. oldun!
+Kod bulunamadı
+Pes et
+{n} altınla devam et

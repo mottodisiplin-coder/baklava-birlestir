@@ -1,0 +1,105 @@
+Baklava Merge
+Verbinde Süßes, bevor die Kunden gehen!
+Punkte
+Rekord
+Löffel
+Schütteln
+Spielen
+Weiter
+Nochmal
+Neuer Rekord!
+Werbung ansehen und weiter
+1 Herz, sauberes Blech und ruhige Kunden
+Pause
+Ton
+Musik
+Vibration
+An
+Aus
+Sprache
+Dessertbuch
+Optionen
+Zurück
+Hauptmenü
+Werbe-Datenschutz
+Datenschutzerklärung
+Heutige Bestellung: {n} × {x}
+Belohnung: 1 Löffel, 1 Schütteln
+Bestellung fertig! +1 Löffel, +1 Schütteln
+Fertig, morgen kommt eine neue
+Tippe auf die Süßigkeit, die weg soll
+Gerade keine Werbung verfügbar, versuch es später
+Testversion: hier erscheint Werbung
+Wische über 3 gleiche Süßigkeiten und lass los!
+Längere Ketten machen größere Desserts: 3, 5, 8!
+{x}: aufgebraucht
+Kurze Werbung ansehen und 1 erhalten
+Werbung ansehen
+Nein danke
+Combo
+Level
+Kunden
+Level
+Endlos
+Endlosmodus ab Level 8
+Sterne
+Start
+Die Kunden sind weg!
+Neue Hürde!
+Der letzte Kunde ist der Pascha! Er will etwas Großes.
+Der Pascha kommt!
+SIRUPZEIT!
+Blitzschnell!
+Happs!
+3-Sterne-Geschenk:
+Verliere keinen Kunden für 3 Sterne
+{a} von {b} Kunden bedient
+Pistazie|Haselnuss|Akide-Bonbon|Lokum|Lokma|Şekerpare|Mandelkeks|Halka|Künefe|Güllaç|Baklava
+Geschafft!|Sehr gut!|Perfekt!
+Schön!|Super!|Wahnsinn!|Legendär!
+Eckladen|Großer Basar|Bosporus-Fähre|Kappadokien|Rummelplatz|Palastküche
+Verbrannter Keks|Stromausfall|Gefrorenes|Hoher Seegang|Freche Biene
+Lässt sich nicht verbinden. Zwei Ketten daneben oder eine 5er-Kette zerbrechen ihn.|Nur um deinen Finger ist Licht. Merk dir das Blech!|Gefroren nicht verbindbar. Eine Kette daneben schmilzt das Eis.|Das Blech kippt hin und her, alles rutscht.|Sie verdirbt eine Süßigkeit, wenn der Ring voll ist. Tippe sie vorher an!
+Laden
+Gold
+Ohne Werbung
+Keine Werbung zwischen Leveln. Belohnungsvideos bleiben freiwillig.
+Gekauft
+Nutzen
+Aktiv
+Honigspur|Regenbogenspur|Eisspur|Feuerspur
+Nicht genug Gold
+Käufe gehen nur in der Play-Store-Version
+Danke!
+Erfolge
+Abholen
+Bediene {n} Kunden|Bilde {n} 8er-Ketten|Sammle {n} Sterne|Schaffe {n} Level|Starte {n}× Sirupzeit|Verjage {n} Bienen|Zerbrich {n} verbrannte Kekse|Gewinne {n} Duelle|Mache {n} Baklavas|Spiele {n} Tage in Folge
+Tagesgeschenk
+Tag {n}
+Duell
+Liga
+Gleiches Blech, gleiche Kunden, 90 Sekunden. Mehr Punkte gewinnt!
+Gegner finden
+Mit Freund spielen
+Code erstellen
+Code
+Beitreten
+Sag deinem Freund diesen Code:
+Suche Gegner…
+Mit Roboter üben
+Gerade kein Gegner da. Übe mit dem Roboter oder versuch es erneut.
+Keine Internetverbindung
+Online-Spiel ist noch nicht offen
+Du
+Gewonnen!
+Verloren
+Unentschieden!
+Noch {n} Tage
+Sei diese Woche der Erste!
+Namen ändern
+Meine Online-Daten löschen
+Deine Online-Daten wurden gelöscht
+Letzte Woche: Platz {n}!
+Code nicht gefunden
+Aufgeben
+Weiter für {n} Gold
