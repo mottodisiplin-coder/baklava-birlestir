@@ -181,7 +181,7 @@ const e=Math.max(0,pen-1.2)/pen;a.px-=dx*ka*e;a.py-=dy*ka*e;b.px+=dx*kb*e;b.py+=
 const tx=-dy,ty=dx,rel=(a.x-a.px-b.x+b.px)*tx+(a.y-a.py-b.y+b.py)*ty+(a.a-a.pa)*a.r+(b.a-b.pa)*b.r;let L=rel/(3*t);a.tch=b.tch=1;const m=MU*pen/t;L=Math.max(-m,Math.min(m,L));
 a.x-=L*wa*tx;a.y-=L*wa*ty;b.x+=L*wb*tx;b.y+=L*wb*ty;a.a-=2*L*wa/a.r;b.a-=2*L*wb/b.r}}
 for(const b of B){if(b.y+b.r>H)wall(b,0,1,b.y+b.r-H);if(b.x-b.r<0)wall(b,-1,0,b.r-b.x);if(b.x+b.r>W)wall(b,1,0,b.x+b.r-W);
-const k=.9992,vy=b.vy;b.vx=(b.x-b.px)/h*k;b.vy=(b.y-b.py)/h*k;b.w=(b.a-b.pa)/h*(b.tch?1-ROLL:.998);b.tch=0;if(vy-b.vy>260&&b.sq<=0&&b.age>.1)b.sq=.8;const v=Math.hypot(b.vx,b.vy);if(v>1100){b.vx*=1100/v;b.vy*=1100/v}}
+const k=.9992,vy=b.vy;b.vx=(b.x-b.px)/h*k;b.vy=(b.y-b.py)/h*k;b.w=(b.a-b.pa)/h*(b.tch?1-ROLL:.998);b.tch=0;if(vy-b.vy>260&&b.sq<=0&&b.age>.1)b.sq=.8;const v=Math.hypot(b.vx,b.vy);if(v>1100){b.vx*=1100/v;b.vy*=1100/v}if(b.vy<-300)b.vy=-300;if(b.y-b.r<Y0+20&&b.vy<0)b.vy=0}
 }
 const gain=p=>{p*=run&&run.fever>0?2:1;score+=p;$('sp').textContent=score;return p};
 const say=(x,y,s,z,k)=>F.push({x,y,t:0,s,z:z||'',k:k||1});
@@ -202,7 +202,7 @@ B=B.filter(o=>!o.dead);
 const g=goal();if(q===g.lv&&!S.done&&++S.prog>=g.n){S.done=1;S.pw[0]++;S.pw[1]++;toast(T('goalDone'));sfx.win();hudPw()}}
 /* tepsi hep dolu kalır: eksilenin yerine yukarıdan yenisi yağar */
 const FILL=.585;let rainT=0;
-function rain(dt){rainT-=dt;if(rainT>0)return;let a=0;for(const b of B)a+=Math.PI*b.r*b.r;if(a>FILL*W*(H-Y0)||B.length>64)return;rainT=.055;const k=run.L.kinds,l=k[Math.random()*k.length|0];const x=R[l]+Math.random()*(W-2*R[l]);if(B.some(b=>b.y<70&&Math.abs(b.x-x)<b.r+R[l]))return;S.seen|=1<<l;B.push(body(l,x,Y0-10,{vy:260,ice:run.L.m.buz&&Math.random()<.14?1:0}))}
+function rain(dt){rainT-=dt;if(rainT>0)return;let a=0;for(const b of B)a+=Math.PI*R[b.l]**2;if(a>FILL*W*(H-Y0)||B.length>64)return;rainT=.055;const k=run.L.kinds,l=k[Math.random()*k.length|0];const x=R[l]+Math.random()*(W-2*R[l]);if(B.some(b=>b.y<70&&Math.abs(b.x-x)<b.r+R[l]))return;S.seen|=1<<l;B.push(body(l,x,Y0-10,{vy:260,ice:run.L.m.buz&&Math.random()<.14?1:0}))}
 function stir(){const f=B.filter(b=>free(b)&&b.l<5);const l=run.L.kinds[Math.random()*run.L.kinds.length|0];f.sort(()=>Math.random()-.5).slice(0,Math.ceil(f.length*.35)).forEach(b=>{b.l=l;b.r=R[l]*.6;b.sq=1;burst(b.x,b.y,EDGE[l],5)})}
 function heat(v){run.heat+=v;if(run.heat>=1){run.heat=0;run.fever=7;quake=.5;say(W/2,LINE+130,T('fever'),'',1.7);sfx.win();buzz([40,30,80]);for(const b of B)if(b.l===BURNT){burst(b.x,b.y,'#3a2a26',18);b.dead=1}B=B.filter(b=>!b.dead)}}
 function burst(x,y,c,n){for(let i=0;i<n;i++){const a=Math.random()*TAU,v=60+Math.random()*230;P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-70,t:0,d:.4+Math.random()*.4,r:2+Math.random()*4.5,c})}if(P.length>260)P.splice(0,P.length-260)}
