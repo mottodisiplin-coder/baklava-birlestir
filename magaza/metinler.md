@@ -1,38 +1,38 @@
 # Türkçe
 **Ad:** Baklava Birleştir
 
-**Kısa açıklama:** Aynı tatlıları birleştir, tepsiyi taşırmadan baklavaya ulaş!
+**Kısa açıklama:** Tatlıları zincirle bağla, sabırsız müşterilere yetiştir, baklavaya ulaş!
 
 **Tam açıklama:**
-Fıstıkla başla, baklavayla bitir!
+Tezgâhın başına geç! Müşteriler sırada ve sabırları tükeniyor.
 
-Tatlıyı tepsiye bırak. Aynı iki tatlı birbirine değince birleşir ve daha büyük bir tatlıya dönüşür: fındık, akide şekeri, lokum, lokma, şekerpare, künefe, güllaç ve en sonunda koca bir tepsi baklava. Ama dikkat, tepsi taşarsa oyun biter!
+Aynı tatlıların üstünden parmağını kaydır, zinciri kur, bırak. 3'lü, 5'li ve 8'li zincirler farklı tatlılar yapar. Müşterinin istediğini doğru zincirle hazırla ve kaçmadan yetiştir!
 
-• Tek parmakla oynanır, öğrenmesi bir dakika
-• 11 tatlı: hepsini Tatlı defterinde topla
-• Zincirleme birleştir, puanını katla
-• Kaşık istemediğin tatlıyı alır, Salla tepsiyi karıştırır
-• Her gün yeni sipariş, her gün yeni ödül
+• 6 dünyada 60 bölüm, her bölümde 3 yıldız
+• Yanık kurabiyeler, buzlu tatlılar, elektrik kesintisi, yatan tepsi ve arsız arılar
+• Her dünyanın sonunda büyük siparişiyle Paşa
+• Hızlı ol, Şerbet Zamanı'nı başlat, puanını ikiye katla
+• Rekor kırmak için Sonsuz mod
+• Her gün yeni sipariş ve ödül
 • İnternetsiz de oynanır
-• Kaldığın yerden devam et
 
 # English
 **Title:** Baklava Merge
 
-**Short description:** Drop, match and merge Turkish sweets until you reach the baklava!
+**Short description:** Link sweets into chains, serve impatient customers, reach the baklava!
 
 **Full description:**
-Start with a pistachio, finish with baklava!
+Step behind the counter! Customers are lining up and running out of patience.
 
-Drop sweets into the tray. When two of the same touch, they merge into a bigger one: hazelnut, Turkish delight, lokma, şekerpare, künefe, güllaç and finally a whole tray of baklava. Careful: if the tray overflows, the game is over!
+Slide across matching sweets, build a chain and let go. Chains of 3, 5 and 8 make different desserts. Make exactly what the customer wants, and serve it before they leave!
 
-• One-finger play, learn it in a minute
-• 11 desserts to collect in your Dessert book
-• Chain merges to multiply your score
-• The spoon removes a sweet, Shake stirs the tray
+• 60 levels in 6 worlds, 3 stars in each
+• Burnt cookies, frozen sweets, power cuts, tilting trays and cheeky bees
+• The Pasha and his big order at the end of every world
+• Be quick, start the Syrup Rush and double your score
+• Endless mode for record hunters
 • A new order and reward every day
 • Plays offline
-• Pick up where you left off
 
 # Play Console formu
 - Uygulama türü: Oyun, Kategori: Bulmaca, Ücretsiz

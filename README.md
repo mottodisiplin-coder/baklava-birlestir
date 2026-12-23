@@ -1,6 +1,6 @@
 # Baklava Birleştir
 
-Aynı tatlıların birleştiği tek parmaklık Android oyunu. Türkçe ve İngilizce.
+Aynı tatlıları zincirle bağlayıp sabırsız müşterilere yetiştirdiğin Android oyunu: 60 bölüm ve sonsuz mod. Türkçe ve İngilizce.
 
 - `kaynak/index.html`: oyunun kendisi. Değiştirdikten sonra `python3 kaynak/derle.py` çalıştırılır.
 - `app/`: oyunu gösteren Android uygulaması, reklamlar ve reklam izni.
