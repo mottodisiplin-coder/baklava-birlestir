@@ -1,0 +1,34 @@
+plugins { id 'com.android.application' }
+def ayar = { k -> project.property(k).toString().trim() }
+def imza = new Properties()
+def imzaDosyasi = rootProject.file('imza.properties')
+if (imzaDosyasi.exists()) imzaDosyasi.withInputStream { imza.load(it) }
+android {
+    namespace 'com.baklavabirlestir.oyun'
+    compileSdk 36
+    buildFeatures { buildConfig true }
+    defaultConfig {
+        applicationId ayar('uygulamaKimligi')
+        minSdk 26
+        targetSdk 36
+        versionCode ayar('surumKodu').toInteger()
+        versionName ayar('surumAdi')
+        manifestPlaceholders = [admobUygulama: ayar('admobUygulama')]
+        buildConfigField 'String', 'ODULLU', "\"${ayar('admobOdullu')}\""
+        buildConfigField 'String', 'GECIS', "\"${ayar('admobGecis')}\""
+        buildConfigField 'String', 'POLITIKA', "\"${ayar('politikaAdresi')}\""
+    }
+    signingConfigs { if (imza) yayin { storeFile rootProject.file(imza.dosya); storePassword imza.sifre; keyAlias imza.ad; keyPassword imza.sifre } }
+    buildTypes { release {
+        minifyEnabled true; shrinkResources true
+        proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'kurallar.pro'
+        if (imza) signingConfig signingConfigs.yayin
+    } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false }
+}
+dependencies {
+    implementation 'androidx.webkit:webkit:1.14.0'
+    implementation 'com.google.android.gms:play-services-ads:24.9.0'
+    implementation 'com.google.android.ump:user-messaging-platform:3.2.0'
+}
